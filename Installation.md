@@ -1,0 +1,1 @@
+Hier erfährst du alles darüber wie du den Bot installierst
