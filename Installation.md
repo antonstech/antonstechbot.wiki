@@ -1,6 +1,10 @@
 # Hier erfährst du alles darüber wie du den Bot installierst
 ***
 Debian basierte Distros:
-sudo apt-get git`
-git clone https://github.com/antonstech/simplediscordbot`                                                                                                 cd simplediscordbot`
-sh setup.sh`
+sudo apt-get git
+***
+git clone https://github.com/antonstech/simplediscordbot    
+***                                                                                             
+cd simplediscordbot
+***
+sh setup.sh
