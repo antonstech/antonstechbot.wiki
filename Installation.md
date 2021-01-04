@@ -21,4 +21,9 @@
 - python3 bot.py
 ## Windows
 - Lade dir [Python](https://www.python.org/ftp/python/3.8.7/python-3.8.7-amd64.exe) herunter
-- Lade dir [GIT ](https://github.com/cli/cli/releases/download/v1.4.0/gh_1.4.0_windows_amd64.msi) herunter
+- Lade dir [GIT ](https://github.com/git-for-windows/git/releases/download/v2.30.0.windows.1/Git-2.30.0-64-bit.exe) herunter
+- navigiere über cmd in deinen Wunschinstallationsordner
+- führe git clone https://github.com/antonstech/simplediscordbot  
+- navigiere in den Ordner
+- führe `pip3 install discord.py` aus
+- führe `python3 bot.py`aus
