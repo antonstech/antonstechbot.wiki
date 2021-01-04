@@ -12,3 +12,10 @@
 - cd simplediscordbot
 - pip3 install discord.py
 - python3 bot.py
+### Arch Linux
+- sudo pacman -S python3-pip
+- sudo pacman -S git
+- git clone https://github.com/antonstech/simplediscordbot                                                                                              
+- cd simplediscordbot
+- pip3 install discord.py
+- python3 bot.py
