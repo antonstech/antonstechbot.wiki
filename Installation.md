@@ -20,6 +20,6 @@
 - pip3 install discord.py
 - python3 bot.py
 ## Windows
-- [Python]
+- [Python](https://www.python.org/ftp/python/3.8.7/python-3.8.7-amd64.exe)
 
 -
