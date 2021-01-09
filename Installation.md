@@ -40,3 +40,6 @@ Den Discord Bot Token und den den Riot Developer API Key
 - Um den Bot auf Ihrem Server einzuladen, gehen Sie zum Hauptmenü OAuth2 und setzen ein Häkchen bei Scopes > Bot. Mit dem generierten Link können Sie den 
   Bot am Server anmelden. Dazu kopieren Sie den Link in den Browser und wählen den entsprechenden Server aus.
 - Der Test-Server ist schnell erstellt. Benutzen Sie wahlweise die Discord-Webseite oder die Discord-App und klicken in der entsprechenden Anwendung links auf das Plus-Symbol.
+## Riot Developer API Key
+-gehe auf [https://developer.riotgames.com](https://developer.riotgames.com) und registriere dich dort
+-kopiere den DEVELOPMENT API KEY und ja das wars 
