@@ -32,6 +32,11 @@ Um den Bot im vollen Umfang zu Nutzen benötigt man derzeit 2 API Keys
 Den Discord Bot Token und den den Riot Developer API Key
 ## Discord Bot Token
 - auf [https://discord.com/developers](https://discord.com/developers) gehen
-
-![Schritt 1](https://i.ibb.co/CwFg5N0/Schritt-1.png)
-`<a href="https://www.imagebanana.com/s/1996/uRXV7n9U.html" target="_blank"><img src="https://s1.imagebanana.com/file/210109/uRXV7n9U.PNG" title="Bild auf ImageBanana anzeigen"></a>`
+- Sofern Sie noch keinen Account beim Developer-Portal besitzen, registrieren Sie sich zunächst.
+- Klicken Sie auf das Menü-Symbol und wechseln Sie zu Applications. Danach klicken Sie auf New Application. Anschließend werden Sie danach gefragt, einen
+  Namen für die App zu vergeben. In unserem Beispiel heißt die App myApp.
+- Im Hauptmenü Bot erstellen Sie einen Bot User, indem Sie auf den Button Add Bot klicken. Der Schalter Public Bot sollte aktiv sein, damit andere Ihren
+  Bot einladen können. Die Option Requires OAuth2 Code Grant sollte hingegen deaktiviert sein.
+- Um den Bot auf Ihrem Server einzuladen, gehen Sie zum Hauptmenü OAuth2 und setzen ein Häkchen bei Scopes > Bot. Mit dem generierten Link können Sie den 
+  Bot am Server anmelden. Dazu kopieren Sie den Link in den Browser und wählen den entsprechenden Server aus.
+- Der Test-Server ist schnell erstellt. Benutzen Sie wahlweise die Discord-Webseite oder die Discord-App und klicken in der entsprechenden Anwendung links auf das Plus-Symbol.
