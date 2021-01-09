@@ -27,3 +27,11 @@
 - navigiere in den Ordner
 - führe `pip3 install discord.py` aus
 - führe `python3 bot.py`aus
+# WICHTIG: API Tokens bekommen
+Um den Bot im vollen Umfang zu Nutzen benötigt man derzeit 2 API Keys
+Den Discord Bot Token und den den Riot Developer API Key
+## Discord Bot Token
+- auf [https://discord.com/developers](https://discord.com/developers) gehen
+
+![Schritt 1](https://i.ibb.co/CwFg5N0/Schritt-1.png)
+`<a href="https://www.imagebanana.com/s/1996/uRXV7n9U.html" target="_blank"><img src="https://s1.imagebanana.com/file/210109/uRXV7n9U.PNG" title="Bild auf ImageBanana anzeigen"></a>`
