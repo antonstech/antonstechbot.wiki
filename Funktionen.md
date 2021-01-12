@@ -1,4 +1,4 @@
-### Info: () sind immer Dinge die du noch dazutippen musst damit der Command Funktioniert.
+### Info: ( ) sind immer Dinge die du noch dazutippen musst damit der Command Funktioniert.
 - wetter (stadt) - zeigt das Wetter in der ausgewählten Stadt an
 - give (item) (name) - simuliert eine Minecraft Konsole
 - lol (level/rang) (name) zeigt das Level + Spielersymbol oder die Ranked Stats inklusive Winrate usw an
