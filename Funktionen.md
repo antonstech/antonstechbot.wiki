@@ -11,4 +11,4 @@
 - hosten schickt einen Link zum Installationstutorial
 - einladen schickt einen Einladungslink zum Bot
 - code zeigt den Code vom Bot an
-- Version zeigt die aktuelle Version vom Bot an
+- version zeigt die aktuelle Version vom Bot an
