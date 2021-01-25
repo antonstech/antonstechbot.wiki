@@ -34,7 +34,7 @@ Den Discord Bot Token und den den Riot Developer API Key
 - auf [https://discord.com/developers](https://discord.com/developers) gehen
 - Sofern Sie noch keinen Account beim Developer-Portal besitzen, registrieren Sie sich zunächst.
 - Klicken Sie auf das Menü-Symbol und wechseln Sie zu Applications. Danach klicken Sie auf New Application. Anschließend werden Sie danach gefragt, einen
-  Namen für die App zu vergeben. In unserem Beispiel heißt die App myApp.
+  Namen für die App zu vergeben.
 - Im Hauptmenü Bot erstellen Sie einen Bot User, indem Sie auf den Button Add Bot klicken. Der Schalter Public Bot sollte aktiv sein, damit andere Ihren
   Bot einladen können. Die Option Requires OAuth2 Code Grant sollte hingegen deaktiviert sein.
 - Um den Bot auf Ihrem Server einzuladen, gehen Sie zum Hauptmenü OAuth2 und setzen ein Häkchen bei Scopes > Bot. Mit dem generierten Link können Sie den 
@@ -42,4 +42,7 @@ Den Discord Bot Token und den den Riot Developer API Key
 - Der Test-Server ist schnell erstellt. Benutzen Sie wahlweise die Discord-Webseite oder die Discord-App und klicken in der entsprechenden Anwendung links auf das Plus-Symbol.
 ## Riot Developer API Key
 -gehe auf [https://developer.riotgames.com](https://developer.riotgames.com) und registriere dich dort
--kopiere den DEVELOPMENT API KEY und ja das wars 
+-kopiere den DEVELOPMENT API KEY und füge ihm beim Bot Start ein
+## Osu Api Key
+-gehe auf [https://osu.ppy.sh/p/api/](https://osu.ppy.sh/p/api/) und logge dich mit deinem Osu Account ein oder erstelle dir einen
+-kopiere den Api Key und füge ihm beim Bot start ein
