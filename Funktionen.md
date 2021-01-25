@@ -5,7 +5,9 @@
 - clear (anzahl) löscht Nachrichten
 - benutzerinfo (name) zeigt einige Infos über einen Benutzer an
 - hilfe - zeigt eine Hilfe an
-- mc (adresse) zeigt dir Infos zu einem minecraftserver an
+- mc server (adresse) zeigt dir Infos zu einem minecraftserver an
+- mc skin (name) zeigt den Skin eines Spielers an
+- osu (name) Zeigt Stats zu einem Spieler an
 - hosten schickt einen Link zum Installationstutorial
 - einladen schickt einen Einladungslink zum Bot
 - code zeigt den Code vom Bot an
