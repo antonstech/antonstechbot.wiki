@@ -12,3 +12,4 @@
 - einladen schickt einen Einladungslink zum Bot
 - code zeigt den Code vom Bot an
 - version zeigt die aktuelle Version vom Bot an
+- earth2 Zeigt Earth2 Statistiken für Deutschland an
