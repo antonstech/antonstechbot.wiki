@@ -3,27 +3,27 @@
 ### Debian basierte Distro
 - sudo apt-get git
 - git clone https://github.com/antonstech/simplediscordbot                                                                                              
-- cd simplediscordbot
+- cd antonstechbot
 - sh setup.sh
 ### Fedora 
 - sudo yum install python3-pip
 - sudo yum install git 
 - git clone https://github.com/antonstech/simplediscordbot                                                                                              
-- cd simplediscordbot
+- cd antonstechbot
 - pip3 install discord.py
 - python3 start
 ### Arch Linux
 - sudo pacman -S python3-pip
 - sudo pacman -S git
 - git clone https://github.com/antonstech/simplediscordbot                                                                                              
-- cd simplediscordbot
+- cd antonstechbot
 - pip3 install discord.py
 - python3 start
 ## Windows
 - Lade dir [Python](https://www.python.org/ftp/python/3.8.7/python-3.8.7-amd64.exe) herunter
 - Lade dir [GIT ](https://github.com/git-for-windows/git/releases/download/v2.30.0.windows.1/Git-2.30.0-64-bit.exe) herunter
 - navigiere über cmd in deinen Wunschinstallationsordner
-- führe git clone https://github.com/antonstech/simplediscordbot  
+- führe git clone https://github.com/antonstech/antonstechbot
 - navigiere in den Ordner
 - führe `pip3 install discord.py` aus
 - führe `python3 start`aus
