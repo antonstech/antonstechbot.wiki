@@ -13,3 +13,5 @@
 - code zeigt den Code vom Bot an
 - version zeigt die aktuelle Version vom Bot an
 - earth2 Zeigt Earth2 Statistiken für Deutschland an
+- ip (irgendeineipadresse) Zeigt Stadt ISP Usw zur IP-Adresse an
+- bild mit anime zeigt den Namen des Animes an
