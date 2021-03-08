@@ -41,8 +41,11 @@ Den Discord Bot Token und den den Riot Developer API Key
   Bot am Server anmelden. Dazu kopieren Sie den Link in den Browser und wählen den entsprechenden Server aus.
 - Der Test-Server ist schnell erstellt. Benutzen Sie wahlweise die Discord-Webseite oder die Discord-App und klicken in der entsprechenden Anwendung links auf das Plus-Symbol.
 ## Riot Developer API Key
--gehe auf [https://developer.riotgames.com](https://developer.riotgames.com) und registriere dich dort
--kopiere den DEVELOPMENT API KEY und füge ihm beim Bot Start ein
+- gehe auf [https://developer.riotgames.com](https://developer.riotgames.com) und registriere dich dort
+- kopiere den DEVELOPMENT API KEY und füge ihm beim Bot Start ein
 ## Osu Api Key
--gehe auf [https://osu.ppy.sh/p/api/](https://osu.ppy.sh/p/api/) und logge dich mit deinem Osu Account ein oder erstelle dir einen
--kopiere den Api Key und füge ihm beim Bot start ein
+- gehe auf [https://osu.ppy.sh/p/api/](https://osu.ppy.sh/p/api/) und logge dich mit deinem Osu Account ein oder erstelle dir einen
+- kopiere den Api Key und füge ihm beim Bot start ein
+## ipdata.co Api Key
+- gehe auf [https://dashboard.ipdata.co/sign-up.html](https://dashboard.ipdata.co/sign-up.html) und registriere dich dort kostenlos
+- Kopiere den Api Key und füge ihn dann ein
