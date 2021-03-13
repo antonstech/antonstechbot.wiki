@@ -28,7 +28,7 @@
 - führe `pip3 install discord.py` aus
 - führe `python3 start.py`aus
 # WICHTIG: API Tokens bekommen
-Um den Bot im vollen Umfang zu Nutzen benötigt man derzeit 2 API Keys
+Um den Bot im vollen Umfang zu Nutzen benötigt man derzeit 3 API Keys
 Den Discord Bot Token und den den Riot Developer API Key
 ## Discord Bot Token
 - auf [https://discord.com/developers](https://discord.com/developers) gehen
