@@ -20,8 +20,8 @@
 - pip3 install discord.py
 - python3 start.py
 ## Windows
-- Lade dir [Python](https://www.python.org/ftp/python/3.8.7/python-3.8.7-amd64.exe) herunter
-- Lade dir [GIT ](https://github.com/git-for-windows/git/releases/download/v2.30.0.windows.1/Git-2.30.0-64-bit.exe) herunter
+- Lade dir [Python](https://www.python.org/ftp/python/3.9.2/python-3.9.2-amd64.exe) herunter
+- Lade dir [GIT ](https://github.com/git-for-windows/git/releases/download/v2.30.2.windows.1/Git-2.30.2-64-bit.exe) herunter
 - navigiere über cmd in deinen Wunschinstallationsordner
 - führe git clone https://github.com/antonstech/antonstechbot
 - navigiere in den Ordner
