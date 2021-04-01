@@ -4,7 +4,7 @@
 - MySQL Server mit Permissions Datenbanken und Tables zu bearbeiten
 - Und natürlich auch noch Ports freigegeben usw
 ### Installation:
-- start.sh ausführen
+- start.py ausführen
 - MySQL auswählen
 - Daten eingeben
 - Falls Port nicht umgeändert wurde ist er normalerweise 3306
