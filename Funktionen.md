@@ -2,7 +2,7 @@
 Für Hoster gibt es auch noch [Chat Logging via MySQL](https://github.com/antonstech/antonstechbot/wiki/MySQL-logging)
 
 # Inhaltsverzeichnis:
-* Wetter
+* [Wetter](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Wetter)
 * Anime
 * Corona
 * Minecraft
@@ -12,7 +12,7 @@ Für Hoster gibt es auch noch [Chat Logging via MySQL](https://github.com/antons
 * Reddit
 * Benutzerinfo
 * IP
-* Earth2
+* [Earth2](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Earth2)
 
 ## Wetter 
 ![Wetter Funktion](https://i.imgur.com/BW3Vs66.png)
