@@ -6,12 +6,12 @@ Für Hoster gibt es auch noch [Chat Logging via MySQL](https://github.com/antons
 * [Anime](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Anime)
 * [Corona](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Corona)
 * [Minecraft](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Minecraft)
-* Memes
+* [Memes](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Meme)
 * League of Legends
-* Osu
-* Reddit
-* Benutzerinfo
-* IP
+* [Osu](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Osu)
+* [Reddit](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Reddit)
+* [Benutzerinfo](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Benutzerinfo)
+* [IP ](https://github.com/antonstech/antonstechbot/wiki/Funktionen#IP)
 * [Earth2](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Earth2)
 
 ## Wetter 
