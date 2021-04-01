@@ -1,4 +1,18 @@
 # Hier wird jede Funktion des Discordbots zusammen mit einem Screenshot aufgezeigt
+Für Hoster gibt es auch noch [Chat Logging via MySQL](https://github.com/antonstech/antonstechbot/wiki/MySQL-logging)
+
+# Inhaltsverzeichnis:
+* Wetter
+* Anime
+* Corona
+* Minecraft
+* Memes
+* League of Legends
+* Osu
+* Reddit
+* Benutzerinfo
+* IP
+* Earth2
 
 ## Wetter 
 ![Wetter Funktion](https://i.imgur.com/BW3Vs66.png)
