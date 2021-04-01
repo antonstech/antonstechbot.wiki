@@ -7,7 +7,7 @@ Für Hoster gibt es auch noch [Chat Logging via MySQL](https://github.com/antons
 * [Corona](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Corona)
 * [Minecraft](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Minecraft)
 * [Memes](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Meme)
-* [League of Legends](https://github.com/antonstech/antonstechbot/wiki/Funktionen#League of Legends)
+* [League of Legends](https://github.com/antonstech/antonstechbot/wiki/Funktionen#LeagueofLegends)
 * [Osu](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Osu)
 * [Reddit](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Reddit)
 * [Benutzerinfo](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Benutzerinfo)
