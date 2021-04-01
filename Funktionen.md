@@ -3,9 +3,9 @@ Für Hoster gibt es auch noch [Chat Logging via MySQL](https://github.com/antons
 
 # Inhaltsverzeichnis:
 * [Wetter](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Wetter)
-* Anime
-* Corona
-* Minecraft
+* [Anime](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Anime)
+* [Corona](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Corona)
+* [Minecraft](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Minecraft)
 * Memes
 * League of Legends
 * Osu
