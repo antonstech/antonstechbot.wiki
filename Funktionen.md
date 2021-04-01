@@ -23,6 +23,11 @@
 
 ***
 
+## Meme
+![Memes](https://i.imgur.com/KVNelxm.png)
+
+***
+
 ## League of Legends
 ![lol rang](https://i.imgur.com/h3Ajokk.png)
 ![lol level](https://i.imgur.com/w9pWNa7.png)
@@ -31,6 +36,11 @@
 
 ## Osu 
 ![Osu](https://i.imgur.com/DfxmRfA.png)
+
+***
+
+## Reddit
+![Reddit](https://i.imgur.com/d38UHEr.png)
 
 ***
 
