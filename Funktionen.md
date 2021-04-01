@@ -1,16 +1,9 @@
-### Info: ( ) sind immer Dinge die du noch dazutippen musst damit der Command Funktioniert.
-- wetter (stadt) - zeigt das Wetter in der ausgewählten Stadt an
-- lol (level/rang) (name) zeigt das Level + Spielersymbol oder die Ranked Stats inklusive Winrate usw an
-- clear (anzahl) löscht Nachrichten
-- benutzerinfo (name) zeigt einige Infos über einen Benutzer an
-- hilfe - zeigt eine Hilfe an
-- mc server (adresse) zeigt dir Infos zu einem minecraftserver an
-- mc skin (name) zeigt den Skin eines Spielers an
-- osu (name) Zeigt Stats zu einem Spieler an
-- hosten schickt einen Link zum Installationstutorial
-- einladen schickt einen Einladungslink zum Bot
-- code zeigt den Code vom Bot an
-- version zeigt die aktuelle Version vom Bot an
-- earth2 Zeigt Earth2 Statistiken für Deutschland an
-- ip (irgendeineipadresse) Zeigt Stadt ISP Usw zur IP-Adresse an
-- bild mit anime zeigt den Namen des Animes an
+# Hier wird jede Funktion des Discordbots zusammen mit einem Screenshot aufgezeigt
+
+## Wetter 
+![Wetter Funktion](https://i.imgur.com/BW3Vs66.png)
+## Anime
+![Anime Funktion](https://i.imgur.com/U901B0C.png)
+## Corona
+![Corona](https://i.imgur.com/EKRceV0.png)
+![Corona Impfung](https://i.imgur.com/gnF4NLF.png)
