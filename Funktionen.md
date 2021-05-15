@@ -1,5 +1,4 @@
 # Hier wird jede Funktion des Discordbots zusammen mit einem Screenshot aufgezeigt
-Für Hoster gibt es auch noch [Chat Logging via MySQL](https://github.com/antonstech/antonstechbot/wiki/MySQL-logging)
 
 # Inhaltsverzeichnis:
 * [Wetter](https://github.com/antonstech/antonstechbot/wiki/Funktionen#Wetter)
