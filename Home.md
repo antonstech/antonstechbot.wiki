@@ -1,2 +1,1 @@
-SimpleBot ist ein wie der Name schon sagt simpler discord Bot welcher für Anfänger nachvollziehbar Programmiert ist und nützliche Funktionen beinhaltet.
-![logo](https://antonstech.de/Logo.png)
+antonstechbot is a simple discord bot with many individual Features and is easy to self-host
