@@ -10,14 +10,14 @@
 - sudo yum install git 
 - git clone https://github.com/antonstech/simplediscordbot                                                                                              
 - cd antonstechbot
-- pip3 install discord.py
+- pip3 install -r requirements.txt
 - python3 start.py
 ### Arch Linux
 - sudo pacman -S python3-pip
 - sudo pacman -S git
 - git clone https://github.com/antonstech/simplediscordbot                                                                                              
 - cd antonstechbot
-- pip3 install discord.py
+- pip3 install -r requirements.txt
 - python3 start.py
 ## Windows
 - Download [Python](https://www.python.org/ftp/python/3.9.2/python-3.9.2-amd64.exe)
@@ -25,10 +25,10 @@
 - navigate via cmd to your desired installation folder
 - run git clone https://github.com/antonstech/antonstechbot
 - navigate to the folder
-- execute `pip3 install discord.py
+- execute `pip3 install -r requirements.txt
 - execute `python3 start.py
 # IMPORTANT: Get API tokens
-To use the bot to its full extent you currently need 3 API Keys
+To use the bot to its full extent you currently need 4 API Keys
 The Discord Bot Token and the Riot Developer API Key
 ## Discord Bot Token
 - go to [https://discord.com/developers](https://discord.com/developers)
