@@ -1,6 +1,6 @@
-# Hier erfährst du alles darüber wie du den Bot installierst
+# Here you will learn everything about how to install the bot
 ## Linux
-### Debian basierte Distro
+### Debian based distro
 - sudo apt-get git
 - git clone https://github.com/antonstech/simplediscordbot                                                                                              
 - cd antonstechbot
@@ -20,32 +20,34 @@
 - pip3 install discord.py
 - python3 start.py
 ## Windows
-- Lade dir [Python](https://www.python.org/ftp/python/3.9.2/python-3.9.2-amd64.exe) herunter
-- Lade dir [GIT ](https://github.com/git-for-windows/git/releases/download/v2.30.2.windows.1/Git-2.30.2-64-bit.exe) herunter
-- navigiere über cmd in deinen Wunschinstallationsordner
-- führe git clone https://github.com/antonstech/antonstechbot
-- navigiere in den Ordner
-- führe `pip3 install discord.py` aus
-- führe `python3 start.py`aus
-# WICHTIG: API Tokens bekommen
-Um den Bot im vollen Umfang zu Nutzen benötigt man derzeit 3 API Keys
-Den Discord Bot Token und den den Riot Developer API Key
+- Download [Python](https://www.python.org/ftp/python/3.9.2/python-3.9.2-amd64.exe)
+- download [GIT ](https://github.com/git-for-windows/git/releases/download/v2.30.2.windows.1/Git-2.30.2-64-bit.exe)
+- navigate via cmd to your desired installation folder
+- run git clone https://github.com/antonstech/antonstechbot
+- navigate to the folder
+- execute `pip3 install discord.py
+- execute `python3 start.py
+# IMPORTANT: Get API tokens
+To use the bot to its full extent you currently need 3 API Keys
+The Discord Bot Token and the Riot Developer API Key
 ## Discord Bot Token
-- auf [https://discord.com/developers](https://discord.com/developers) gehen
-- Sofern Sie noch keinen Account beim Developer-Portal besitzen, registrieren Sie sich zunächst.
-- Klicken Sie auf das Menü-Symbol und wechseln Sie zu Applications. Danach klicken Sie auf New Application. Anschließend werden Sie danach gefragt, einen
-  Namen für die App zu vergeben.
-- Im Hauptmenü Bot erstellen Sie einen Bot User, indem Sie auf den Button Add Bot klicken. Der Schalter Public Bot sollte aktiv sein, damit andere Ihren
-  Bot einladen können. Die Option Requires OAuth2 Code Grant sollte hingegen deaktiviert sein.
-- Um den Bot auf Ihrem Server einzuladen, gehen Sie zum Hauptmenü OAuth2 und setzen ein Häkchen bei Scopes > Bot. Mit dem generierten Link können Sie den 
-  Bot am Server anmelden. Dazu kopieren Sie den Link in den Browser und wählen den entsprechenden Server aus.
-- Der Test-Server ist schnell erstellt. Benutzen Sie wahlweise die Discord-Webseite oder die Discord-App und klicken in der entsprechenden Anwendung links auf das Plus-Symbol.
+- go to [https://discord.com/developers](https://discord.com/developers)
+- Unless you have an account with the developer portal, register first.
+- Click on the menu icon and go to Applications. Then click on New Application. You will then be asked to enter a name for the app.
+  name for the app.
+- In the main Bot menu, create a Bot User by clicking the Add Bot button. The Public Bot button should be active so that others can invite your
+  can invite your bot. The Requires OAuth2 Code Grant option, on the other hand, should be disabled.
+- To invite the bot on your server, go to the main OAuth2 menu and check Scopes > Bot. With the generated link you can register the 
+  Bot to the server. To do this, copy the link into the browser and select the appropriate server.
+- The test server is quickly created. Use either the Discord website or the Discord app and click on the plus icon on the left side of the corresponding application.
 ## Riot Developer API Key
-- gehe auf [https://developer.riotgames.com](https://developer.riotgames.com) und registriere dich dort
-- kopiere den DEVELOPMENT API KEY und füge ihm beim Bot Start ein
+- go to [https://developer.riotgames.com](https://developer.riotgames.com) and register there
+- copy the DEVELOPMENT API KEY and paste it at bot startup
 ## Osu Api Key
-- gehe auf [https://osu.ppy.sh/p/api/](https://osu.ppy.sh/p/api/) und logge dich mit deinem Osu Account ein oder erstelle dir einen
-- kopiere den Api Key und füge ihm beim Bot start ein
+- go to [https://osu.ppy.sh/p/api/](https://osu.ppy.sh/p/api/) and log in with your Osu account or create one
+- copy the api key and paste it at bot startup
 ## ipdata.co Api Key
-- gehe auf [https://dashboard.ipdata.co/sign-up.html](https://dashboard.ipdata.co/sign-up.html) und registriere dich dort kostenlos
-- Kopiere den Api Key und füge ihn dann ein
+- go to [https://dashboard.ipdata.co/sign-up.html](https://dashboard.ipdata.co/sign-up.html) and register there for free
+- Copy the Api Key and paste it then
+
+Translated with www.DeepL.com/Translator (free version)
