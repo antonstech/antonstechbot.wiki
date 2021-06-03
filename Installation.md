@@ -49,5 +49,3 @@ The Discord Bot Token and the Riot Developer API Key
 ## ipdata.co Api Key
 - go to [https://dashboard.ipdata.co/sign-up.html](https://dashboard.ipdata.co/sign-up.html) and register there for free
 - Copy the Api Key and paste it then
-
-Translated with www.DeepL.com/Translator (free version)
