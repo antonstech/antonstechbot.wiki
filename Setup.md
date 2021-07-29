@@ -1,35 +1,24 @@
-# Here you will learn everything about how to install the bot
+# Here you will learn everything about how to set up the Bot
 ## Linux
 ### Debian based distro
-- sudo apt-get git
-- git clone https://github.com/antonstech/simplediscordbot                                                                                              
-- cd antonstechbot
-- sh setup.sh
+- sudo apt-get install git
+- sudp apt-get install python3-pip
 ### Fedora 
-- sudo yum install python3-pip
-- sudo yum install git 
-- git clone https://github.com/antonstech/simplediscordbot                                                                                              
-- cd antonstechbot
-- pip3 install -r requirements.txt
-- python3 start.py
+- sudo dnf install python3-pip
+- sudo dnf install git 
 ### Arch Linux
 - sudo pacman -S python3-pip
 - sudo pacman -S git
-- git clone https://github.com/antonstech/simplediscordbot                                                                                              
+### For all Linux platforms
+- git clone https://github.com/antonstech/antonstechbot                                                                                         
 - cd antonstechbot
 - pip3 install -r requirements.txt
 - python3 start.py
+
 ## Windows
-- Download [Python](https://www.python.org/ftp/python/3.9.2/python-3.9.2-amd64.exe)
-- download [GIT ](https://github.com/git-for-windows/git/releases/download/v2.30.2.windows.1/Git-2.30.2-64-bit.exe)
-- navigate via cmd to your desired installation folder
-- run git clone https://github.com/antonstech/antonstechbot
-- navigate to the folder
-- execute `pip3 install -r requirements.txt
-- execute `python3 start.py
-# IMPORTANT: Get API tokens
-To use the bot to its full extent you currently need 4 API Keys
-The Discord Bot Token and the Riot Developer API Key
+So of course you can host the bot on Windows but everyone with more than 15 IQ is going to use Linux so i am not going to documentate it
+
+# API Keys
 ## Discord Bot Token
 - go to [https://discord.com/developers](https://discord.com/developers)
 - Unless you have an account with the developer portal, register first.
@@ -49,3 +38,5 @@ The Discord Bot Token and the Riot Developer API Key
 ## ipdata.co Api Key
 - go to [https://dashboard.ipdata.co/sign-up.html](https://dashboard.ipdata.co/sign-up.html) and register there for free
 - Copy the Api Key and paste it then
+
+The rest is following soon
