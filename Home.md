@@ -1,7 +1,7 @@
 # antonstechbot is a simple discord bot with many individual Features and is easy to self-host
 - [Invite here](https://top.gg/bot/744218316167708773) (if you don't want to host it yourself)
-- [Installation](https://github.com/antonstech/antonstechbot/wiki/Installation)
-- [Database-Stuff](https://github.com/antonstech/antonstechbot/wiki/Database-Stuff)
+- [Setup(https://github.com/antonstech/antonstechbot/wiki/Setup)
+- [Databases-Stuff](https://github.com/antonstech/antonstechbot/wiki/Databases)
 - [Functions](https://github.com/antonstech/antonstechbot/wiki/Functions)
 # For questions:
 - Discord: DCGALAXY#9729
