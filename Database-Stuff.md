@@ -2,7 +2,10 @@ Okay hey so here i will show u how 2 setup the Databases
 So first of all i would recommend you using [Supabase ](https://supabase.io) because yeah 500 mb free Postgre Storage with fast Servers lol
 Second of all this is the most difficult thing in the complete bot so if you think you dont know how to do this feel free to write me [here](https://github.com/antonstech/antonstechbot/blob/main/README.md) :)
 
-The Bot has 2 Things that need a Postsql Database but both are optional 
+The Bot has many Things that need a Postsql Database so i will make a tutorial for everything here
+Databases the Bot **needs** to run:
+
+Optional Functions:
 1. Is the Message Log which just saves every message the bot gets in a Server
 2. Is the Channel Function where Users can create their own Channels
 So for the Message Log you just need a Table Scheme like this:
