@@ -5,10 +5,16 @@ Second of all this is the most difficult thing in the complete bot so if you thi
 The Bot has many Things that need a Postsql Database so i will make a tutorial for everything here
 Databases the Bot **needs** to run:
 
+Okay so you need to create a database called "prefixes" with a scheme like this:
+```  
+    id          bigint
+    prefix      varchar
+``` 
+
 Optional Functions:
 1. Is the Message Log which just saves every message the bot gets in a Server
 2. Is the Channel Function where Users can create their own Channels
-So for the Message Log you just need a Table Scheme like this:
+So for the Message Log you just need a Table Scheme like this which is called "msglog":
 ```  
     id          bigint
     content     text
