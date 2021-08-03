@@ -13,7 +13,6 @@ Okay so you need to create a database called "prefixes" with a scheme like this:
 
 Optional Functions:
 1. Is the Message Log which just saves every message the bot gets in a Server
-2. Is the Channel Function where Users can create their own Channels
 So for the Message Log you just need a Table Scheme like this which is called "msglog":
 ```  
     id          bigint
@@ -29,5 +28,6 @@ So for the Message Log you just need a Table Scheme like this which is called "m
 ``` 
 And i would also set id as the Primary key
 
+2. Is the Channel Function where Users can create their own Channels
 Channel following...
 
